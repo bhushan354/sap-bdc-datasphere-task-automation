@@ -1,0 +1,8 @@
+{
+  "client_id": "**********put your client id here**********",
+  "client_secret": "**********put your client secret here**********",
+  "authorization_url": "***********put your authorization url here**********",
+  "token_url": "**********put your token url here**********",
+  "access_token": "**********put your access token here**********",
+  "refresh_token": "**********put your refresh token here**********"
+}
